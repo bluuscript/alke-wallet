@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        body {
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 400px;
+            margin: auto 0;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="d-flex justify-content-center">
+        <div class="container">
+            <h2 class="text-center my-5">Hola, <span id="nombre-usuario"></span></h2>
+            <h2 class="text-center my-2">Menú Principal</h2>
+    
+            <div class="d-flex flex-column gap-3">
+                <a href="deposit.html" class="btn btn-primary">Depositar</a>
+                <a href="sendmoney.html" class="btn btn-primary">Enviar Dinero</a>
+                <a href="transactions.html" class="btn btn-primary">Últimos Movimientos</a>
+                <a href="wallet.html" class="btn btn-primary">Wallet</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const usuario = JSON.parse(localStorage.getItem("usuarioSesion"))
+        document.getElementById("nombre-usuario").textContent = usuario.userName
+
+    </script>
+</body>
+
+</html>
